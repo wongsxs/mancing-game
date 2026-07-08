@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tri Wahyudi - Landing Page</title>
+  <style>
+    :root {
+      --primary: #0d47a1;
+      --accent: #42a5f5;
+      --bg: #e3f2fd;
+      --text: #263238;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    header {
+      background: linear-gradient(to right, var(--primary), var(--accent));
+      color: var(--white);
+      padding: 60px 20px 30px;
+      text-align: center;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    header h1 {
+      font-size: 3rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+
+    nav a {
+      margin: 0 12px;
+      color: var(--white);
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ffeb3b;
+    }
+
+    section {
+      margin-top: 50px;
+      padding: 30px;
+      background: var(--white);
+      border-radius: 8px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.05);
+      animation: fadeInUp 0.7s ease forwards;
+    }
+
+    section h2 {
+      color: var(--primary);
+      margin-bottom: 20px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 20px;
+      background-color: var(--primary);
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    .button:hover {
+      background-color: var(--accent);
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 10px;
+      color: #777;
+      font-size: 0.9rem;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(-20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    @keyframes fadeInUp {
+      0% {opacity: 0; transform: translateY(20px);}
+      100% {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Tri Wahyudi</h1>
+      <p>Content Creator | Web Developer | PC Builder</p>
+      <nav>
+        <a href="#about">Tentang</a>
+        <a href="#skills">Keahlian</a>
+        <a href="#projects">Proyek</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+    </header>
+
+    <section id="about">
+      <h2>Tentang Saya</h2>
+      <p>
+        Saya adalah Content Creator dan Web Developer yang bersemangat. Menguasai HTML dan CSS,
+        serta sedang mendalami JavaScript, PHP, dan MySQL. Saya juga hobi merakit PC dan suka
+        menciptakan solusi kreatif berbasis web.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Keahlian</h2>
+      <ul>
+        <li>HTML & CSS (Advanced)</li>
+        <li>JavaScript, PHP (Intermediate)</li>
+        <li>MySQL / Database (Basic)</li>
+        <li>PC Assembly & Troubleshooting</li>
+        <li>Content Creation & Branding</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Proyek Unggulan</h2>
+      <p><strong>Game Simulasi Memancing Berbasis Web</strong></p>
+      <ul>
+        <li>Login, Inventori, dan Sistem Toko</li>
+        <li>HTML, CSS, JS, PHP, dan MySQL</li>
+        <li>Interaktif, bergaya kartun</li>
+      </ul>
+      <p><strong><a href="https://wongsxs.ct.ws" target="_blank">Landing Page WongsXS</a></strong></p>
+      <p>Website personal branding ringan dan modern, dibuat menggunakan HTML + CSS.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Kontak</h2>
+      <p>Email: <a href="mailto:Triw0224@gmail.com">Triw0224@gmail.com</a></p>
+      <p>Lokasi: Kebumen</p>
+      <a class="button" href="mailto:Triw0224@gmail.com">Hubungi Saya</a>
+    </section>
+
+    <footer>
+      &copy; 2025 Tri Wahyudi. Dibuat dengan HTML & CSS.
+    </footer>
+  </div>
+</body>
+</html>

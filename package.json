@@ -1,0 +1,24 @@
+{
+  "name": "mancing-game",
+  "version": "1.0.0",
+  "description": "Multiplayer Fishing Game - Frontend deployed on Vercel",
+  "main": "index.html",
+  "scripts": {
+    "dev": "php -S localhost:8000",
+    "build": "echo 'No build required'",
+    "start": "php -S localhost:8000",
+    "deploy": "vercel"
+  },
+  "keywords": [
+    "game",
+    "fishing",
+    "multiplayer",
+    "php",
+    "vercel"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": "18.x"
+  }
+}

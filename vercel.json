@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "buildCommand": "echo 'Static site - no build needed'",
+  "outputDirectory": ".",
+  "functions": {
+    "api/**/*.php": {
+      "runtime": "php-8.3"
+    }
+  },
+  "routes": [
+    {
+      "src": "^/(?!api/|img/|mp3/|my-folder/|.*\\.php$)",
+      "dest": "/index.html"
+    },
+    {
+      "src": "/(.*)\\.(js|css|png|jpg|jpeg|gif|ico|svg|woff|woff2|ttf|eot)$",
+      "headers": {
+        "cache-control": "max-age=31536000, immutable"
+      }
+    },
+    {
+      "src": "/(.*)\\.php$",
+      "dest": "/$1.php"
+    }
+  ],
+  "env": {
+    "APPS_SCRIPT_URL": "@apps_script_url"
+  }
+}
